@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AIが生成したバズった画像・動画を時系列、閲覧数、ジャンルごとにソートして楽しめるギャラリーサイト。">
+    <title>AI Media Nexus - バズった画像・動画ギャラリー</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Noto+Sans+JP:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <span class="highlight">AI</span> Media Nexus
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" class="active">ホーム</a></li>
+                <li><a href="#">画像</a></li>
+                <li><a href="#">動画</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="news-ticker-container">
+        <div class="news-ticker-label">LATEST AI NEWS</div>
+        <div class="news-ticker">
+            <div class="ticker-content" id="news-content">
+                <span>ニュースデータを取得中... // </span>
+            </div>
+        </div>
+    </div>
+
+    <main class="container">
+        <section class="hero">
+            <div class="mascot-container">
+                <img src="assets/mascot.png" alt="近未来風マスコットキャラクター" class="mascot-img">
+            </div>
+            <div class="hero-text">
+                <h1>AIが創り出す<br><span class="highlight">無限の世界</span>へ</h1>
+                <p>ネットでバズった最新のAI画像・動画をチェックしよう</p>
+            </div>
+        </section>
+
+        <section class="controls">
+            <div class="control-group">
+                <label for="sort-select">並び替え:</label>
+                <select id="sort-select">
+                    <option value="newest">時系列 (新しい順)</option>
+                    <option value="oldest">時系列 (古い順)</option>
+                    <option value="views-desc">閲覧数 (多い順)</option>
+                    <option value="views-asc">閲覧数 (少ない順)</option>
+                </select>
+            </div>
+            <div class="control-group">
+                <label for="genre-filter">ジャンル:</label>
+                <select id="genre-filter">
+                    <option value="all">すべて</option>
+                    <option value="cyberpunk">サイバーパンク</option>
+                    <option value="fantasy">ファンタジー</option>
+                    <option value="scifi">Sci-Fi</option>
+                    <option value="anime">アニメ調</option>
+                    <option value="animal">動物</option>
+                    <option value="game">ゲーム</option>
+                    <option value="bishojo">美少女</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="gallery">
+            <h2 style="display:none;">メディアギャラリー</h2>
+            <div class="media-grid" id="media-grid">
+                <!-- JavaScriptで動的にコンテンツが挿入されます -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AI Media Nexus. All rights reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
